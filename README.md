@@ -5,7 +5,7 @@
 [![Demo Page](https://img.shields.io/badge/Demo-Project%20Page-blue)](https://x-vc.github.io)
 [![Online Demo](https://img.shields.io/badge/Demo-Online%20Demo-green)](https://x-vc.sjtuxlance.com)
 
-Official code release for **X-VC: Zero-shot Streaming Voice Conversion in Codec Space**.
+Official code release for **X-VC: Zero-shot Streaming Voice Conversion in Codec Space**. [ACM MultiMedia 2026]
 
 ![X-VC overview](figures/overview.png)
 
